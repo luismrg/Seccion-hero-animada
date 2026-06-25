@@ -1,0 +1,8 @@
+{
+  "name": "Digloff",
+  "description": "High-fidelity replica of the tasteskill.dev homepage featuring premium 3D magnetic/parallax floating mockups, sleek interactive UI elements, and highly polished typography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
